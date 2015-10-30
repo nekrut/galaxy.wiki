@@ -69,7 +69,7 @@ where you need to make sure that **Whole Gene** is selected ("Whole Gene" here r
 
 ![Second history item](http://galaxy.psu.edu/galaxy101/secondHistoryItem.png)
 
-Now we will rename the two history items to "Exons" and "SNPs" by clicking on the Pencil icon adjacent to each item. Also we will rename history to "Galaxy 101 (2015)" (or whatever you want) by clicking on **Unnamed history** so everything looks like this:
+Now we will rename the two history items to "Exons" and "SNPs" by clicking on the Pencil icon adjacent to each item. After changing the name scroll down and click **Save**.  Also we will rename history to "Galaxy 101 (2015)" (or whatever you want) by clicking on **Unnamed history** so everything looks like this:
 
 ![Rename](http://galaxy.psu.edu/galaxy101/rename.png)
 
@@ -93,14 +93,14 @@ which will contain the following data (showing just one row):
 
 `chr22	15528158	15529139	uc011agd.3_cds_0_0_chr22_15528159_f	0	+	chr22	15528178	15528179	rs200562384	0	-`
 
-Let's take a look at this dataset. The first six columns correspond to exons. The last six correspond to SNPs. You can see that exon with ID `uc011agd.3_cds_0_0_chr22_15528159_f` contains four SNPs with IDs rs567527834, rs200358901, rs545236550, and rs200562384. 
+Let's take a look at this dataset. The first six columns correspond to exons. The last six correspond to SNPs. You can see that exon with ID `uc011agd.3_cds_0_0_chr22_15528159_f` contains many (48) SNPs.
 
 ### 2.1. Counting the number of SNPs per exon
-Above we've seen that exon `uc011agd.3_cds_0_0_chr22_15528159_f` is repeated four times in the above dataset. Thus we can easily compute the number of SNPs per exon by simply counting the number of repetitions of name for each exon. This can be easily done with the **Join, Subtract, and Group -> Group** tool:
+Above we've seen that exon `uc011agd.3_cds_0_0_chr22_15528159_f` is repeated many times (48) in the above dataset. Thus we can easily compute the number of SNPs per exon by simply counting the number of repetitions of name for each exon. This can be easily done with the **Join, Subtract, and Group -> Group** tool:
 
 ![Group](http://galaxy.psu.edu/galaxy101/group1.png)
 
-choose column 4 by selecting "c4" in **Group by** column. Then click on **Add new Operation** and make sure the interface looks exactly as shown below:
+choose column 4 by selecting "Column: 4" in **Group by** column. Then click on **Insert Operation** and make sure the interface looks exactly as shown below:
 
 ![Group2](http://galaxy.psu.edu/galaxy101/group2.png)
 
@@ -174,7 +174,6 @@ Here, the current history is on the left (**Galaxy 101 (2015)**) and your (or mi
 You can also scroll sideways using trackpad gestures, move datasets across histories by simply clicking and dragging, and search for histories and individual datasets. This interface also allows you to switch to any existing history (i.e., making it current). Click **Done** once you're done.
 
 ## :point_right: Continue to [Galaxy 101-2](https://github.com/nekrut/galaxy/wiki/Galaxy101-2)
-
 
 
 
