@@ -77,9 +77,13 @@ Here is what you need to do:
 
 - set **Using reference genome** to `hg38` (red outline);
 - set **Single or Paired-end reads** to `Paired collection` (blue outline);
-- select `M177-collection` from **Select a paired collection** dropdown;
-- In **Set read groups information** select `Automatically assign ID`;
+- select `M177-collection` from **Select a paired collection** dropdown (magenta outline);
+- In **Set read groups information** select `Automatically assign ID` (green outline);
 - scroll down and click **Execute**.
 
+You will see jobs being submitted and new datasets appearing in the history. IN particular below you can see that Galaxy has started four jobs (two yellow and two gray). This is because we have eight paired datasets with each pair being processed separately by `bwa-mem`. As a result we have four `bwa-mem` runs:
 
+![bwa_memCollectionRunning](https://galaxyproject.org/galaxy101/bwa_memCollectionRunning.png)
+
+Once these jobs are finished they will disappear from the history and all results will be represented as a new collection:
 
