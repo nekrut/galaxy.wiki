@@ -72,7 +72,6 @@ By now we see that a collection can be used to bundle a large number of items in
 
 ![bwa_mem_collection_readGroups](https://galaxyproject.org/galaxy101/bwa_mem_collection_readGroups.png)
 
-
 Here is what you need to do:
 
 - set **Using reference genome** to `hg38` (red outline);
@@ -86,4 +85,6 @@ You will see jobs being submitted and new datasets appearing in the history. IN 
 ![bwa_memCollectionRunning](https://galaxyproject.org/galaxy101/bwa_memCollectionRunning.png)
 
 Once these jobs are finished they will disappear from the history and all results will be represented as a new collection:
+
+
 
