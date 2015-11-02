@@ -26,6 +26,47 @@ These datasets represent genomic DNA (enriched for mitochondria via a long range
 
 ## 1.0. Creating a paired dataset collection
 
-If you imported [history]((https://test.galaxyproject.org/u/anton/h/collections) as described above 
+If you imported [history]((https://test.galaxyproject.org/u/anton/h/collections) as described [above](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#00-getting-data), your screen will look something like this:
 
+![manyDatasets](https://galaxyproject.org/galaxy101/manyDatasets.png)
+
+Now click the checkbox in ![HistioryItemControls](https://galaxyproject.org/galaxy101/historyItemControls.png) and you will see your history changing like this:
+
+![historyWithCheckboxes](https://galaxyproject.org/galaxy101/historyWithCheckboxes.png)
+
+Let's click ![all](https://galaxyproject.org/galaxy101/all.png), which will select all datasets in the history, then click ![allSelected](https://galaxyproject.org/galaxy101/forAllSelected.png) and finally select **Build List of Dataset Pairs** from the following menu:
+
+![buildPairs](https://galaxyproject.org/galaxy101/buildPairs.png)
+
+The following wizard will appear:
+
+![collectionCreation](https://galaxyproject.org/galaxy101/collectionCreation.png)
+
+In this case Galaxy automatically assigned pairs using the `_1` and `_2` endings of dataset names. Let's however pretend that this did not happen. Click on **Unpair all** (highlighted in red in the figure above) link and then on **Clear** link (highlighted in blue in the figure above). The interface will change into its virgin state:
+
+![collectionCreationClean](https://galaxyproject.org/galaxy101/collectionCreationClean.png)
+
+Hopefully you remember that we have paired-end data in this scenario. Datasets containing the first (forward) and the second (reverse) read are differentiated by having `_1` and `_2` in the filename. We can use this feature in dataset collection wizard to pair our datasets.  Type `_1` in the left **Filter this list** text box and `_2` in the right:
+
+![1and2](https://galaxyproject.org/galaxy101/1and2.png)
+
+You will see that the dataset collection wizard will automatically filter lists on each side of the interface:
+
+![collectionPrefiltered](https://galaxyproject.org/galaxy101/collectionPrefiltered.png)
+
+Now you can either click **Auto pair** if pairs look good to you (proper combinations of datasets are listed in each line) or pair each forward/reverse group individually by pressing **Pair these datasets** button separating each pair:
+
+![collectionCreation](https://galaxyproject.org/galaxy101/collectionCreation.png)
+
+Now it is time to name the collection:
+
+![collectionNaming](https://galaxyproject.org/galaxy101/collectionNaming.png)
+
+and create the collection by clicking **Create list**. A new item will appear in the history as you can see on the panel **A** below. Clicking on collection will expand it to show four pairs it contains (panel **B**). Clicking individual pairs will expand them further to reveal **forward** and **reverse** datasets (panel **C**). Expanding these further will enable one to see individual datasets (panel **D**).
+
+![collection_ABCD](https://galaxyproject.org/galaxy101/collection_ABCD.png)
+
+
+
+   
 
