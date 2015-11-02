@@ -8,7 +8,16 @@ Here we will show Galaxy features designed to help with the analysis of large nu
 - you have an account in Galaxy ([see this](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#01-setting-up-galaxy-account) if you don't);
 - you have your browser configured as described [here](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#00-getting-your-display-sorted-out).
 
-:warning: #### At this time this tutorial is using Galaxy's test server at http://test.galaxyproject.org. Once these features are on main site these tutorial will be edited to address this change.
+:warning: *At this time this tutorial is using Galaxy's test server at http://test.galaxyproject.org. Once the main site is updated this tutorial will be edited.*
 
+## 0.0. Getting data
+[Here](https://test.galaxyproject.org/u/anton/h/collections) is a history containing a few datasets we will be practicing with (as always with Galaxy tutorial you can upload your own data and play with it instead of the provided datasets):
 
-
+- `M117-bl_1` - family 117, mother, 1-st (F) read from blood
+- `M117-bl_2` - family 117, mother, 2-nd (R) read from blood
+- `M117-ch_1` - family 117, mother, 1-st (F) read from cheek
+- `M117-ch_1` - family 117, mother, 2-nd (R) read from cheek
+- `M117C1-bl_1`- family 117, child, 1-st (F) read from blood
+- `M117C1-bl_2`- family 117, child, 2-nd (R) read from blood
+- `M117C1-ch_1`- family 117, child, 1-st (F) read from cheek
+- `M117C1-ch_2`- family 117, child, 2-nd (R) read from cheek
