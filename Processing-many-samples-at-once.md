@@ -22,3 +22,5 @@ Here we will show Galaxy features designed to help with the analysis of large nu
 - `M117C1-ch_1`- family 117, child, 1-st (**F**) read from **cheek**
 - `M117C1-ch_2`- family 117, child, 2-nd (**R**) read from **cheek**
 
+These datasets represent genomic DNA (enriched for mitochondria via a long range PCR) isolated from blood and cheek (buccal swab) of mother (`M117`) and her child (`M117C1`) on Illumina miSeq using 250 bp paired-reads as described in our [2014](http://www.pnas.org/content/111/43/15474.abstract) manuscript. 
+
