@@ -66,7 +66,7 @@ and create the collection by clicking **Create list**. A new item will appear in
 
 ![collection_ABCD](https://galaxyproject.org/galaxy101/collection_ABCD.png)
 
-2.0. Using collections
+## 2.0. Using collections
 
 By now we see that a collection can be used to bundle a large number of items into a single history item. This means that many Galaxy tools will be able to process all datasets in a collection transparently to you. Let's try to map these datasets to human genome using `bwa-mem` mapper:
 
@@ -86,5 +86,6 @@ You will see jobs being submitted and new datasets appearing in the history. IN 
 
 Once these jobs are finished they will disappear from the history and all results will be represented as a new collection:
 
+![bwa_memCollectionDone](https://galaxyproject.org/galaxy101/bwa_memCollectionDone.png)
 
 
