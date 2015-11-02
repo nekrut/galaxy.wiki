@@ -88,10 +88,12 @@ Once these jobs are finished they will disappear from the history and all result
 
 ![bwa_memCollectionDone](https://galaxyproject.org/galaxy101/bwa_memCollectionDone.png)
 
-Let's look at this collection by clicking on it (panel **A** in the figure below). You can see that now this collection is no longer paired. This is because `bwa-mem` takes forward and reverse data as input, but produces only a single BAM dataset as the output. So what we have in the result is a *list* of four dataset (BAM files). 
+Let's look at this collection by clicking on it (panel **A** in the figure below). You can see that now this collection is no longer paired (compared to . This is because `bwa-mem` takes forward and reverse data as input, but produces only a single BAM dataset as the output. So what we have in the result is a *list* of four dataset (BAM files). 
+
+![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
 
 ## 3.0. Getting down to a single BAM file
 
 The beauty of BAM datasets is that they can be combined in a single entity using so called *Read group* ([learn more](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Understanding_and_manipulating_SAM.2FBAM_datasets) about Read Groups on old wiki, which will be migrated here shortly) 
 
-![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
+
