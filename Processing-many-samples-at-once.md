@@ -88,12 +88,20 @@ Once these jobs are finished they will disappear from the history and all result
 
 ![bwa_memCollectionDone](https://galaxyproject.org/galaxy101/bwa_memCollectionDone.png)
 
-Let's look at this collection by clicking on it (panel **A** in the figure below). You can see that now this collection is no longer paired (compared to . This is because `bwa-mem` takes forward and reverse data as input, but produces only a single BAM dataset as the output. So what we have in the result is a *list* of four dataset (BAM files). 
+Let's look at this collection by clicking on it (panel **A** in the figure below). You can see that now this collection is no longer paired (compared to the collection we created in the beginning of this tutorial). This is because `bwa-mem` takes forward and reverse data as input, but produces only a single BAM dataset as the output. So what we have in the result is a *list* of four dataset (BAM files; panels **B** and **C**). 
 
 ![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
 
 ## 3.0. Getting down to a single BAM file
 
-The beauty of BAM datasets is that they can be combined in a single entity using so called *Read group* ([learn more](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Understanding_and_manipulating_SAM.2FBAM_datasets) about Read Groups on old wiki, which will be migrated here shortly) 
+The beauty of BAM datasets is that they can be combined in a single entity using so called *Read group* ([learn more](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Understanding_and_manipulating_SAM.2FBAM_datasets) about Read Groups on old wiki, which will be migrated here shortly). So let's finally reduce this collection to a single BAM dataset. For this we will use `MergeSamFiles` tool for the `Picard` suite:
+
+![mergeSamFiles](https://galaxyproject.org/galaxy101/mergeSamFiles.png)
+
+If you look at the picture above carefully, you will see that the **Select SAM/BAM dataset or dataset collection** parameter is empty (it says `No sam or bam datasets available.`). This is because we do not have single SAM or BAM datasets in the history. Instead we have a collection. So all you need to do is to click on the **folder** button and you will our BAM collection selected:
+
+![mergeSamFile_Collection](https://galaxyproject.org/galaxy101/mergeSamFile_Collection.png).
+
+Now scroll down and click **Execute**. This will produce a single BAM dataset combining mapping results for our initial set of eight fastq files. 
 
 
