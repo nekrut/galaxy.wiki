@@ -66,7 +66,20 @@ and create the collection by clicking **Create list**. A new item will appear in
 
 ![collection_ABCD](https://galaxyproject.org/galaxy101/collection_ABCD.png)
 
+2.0. Using collections
+
+By now we see that a collection can be used to bundle a large number of items into a single history item. This means that many Galaxy tools will be able to process all datasets in a collection transparently to you. Let's try to map these datasets to human genome using `bwa-mem` mapper:
+
+![bwa_mem_collection_readGroups](https://galaxyproject.org/galaxy101/bwa_mem_collection_readGroups.png)
 
 
-   
+Here is what you need to do:
+
+- set **Using reference genome** to `hg38` (red outline);
+- set **Single or Paired-end reads** to `Paired collection` (blue outline);
+- select `M177-collection` from **Select a paired collection** dropdown;
+- In **Set read groups information** select `Automatically assign ID`;
+- scroll down and click **Execute**.
+
+
 
