@@ -104,4 +104,6 @@ If you look at the picture above carefully, you will see that the **Select SAM/B
 
 Now scroll down and click **Execute**. This will produce a single BAM dataset combining mapping results for our initial set of eight fastq files. 
 
+##The End!
+
 
