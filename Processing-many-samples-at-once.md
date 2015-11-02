@@ -88,4 +88,7 @@ Once these jobs are finished they will disappear from the history and all result
 
 ![bwa_memCollectionDone](https://galaxyproject.org/galaxy101/bwa_memCollectionDone.png)
 
+Let's look at this collection by clicking on it:
+
+![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
 
