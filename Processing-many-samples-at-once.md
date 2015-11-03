@@ -92,7 +92,12 @@ Let's look at this collection by clicking on it (panel **A** in the figure below
 
 ![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
 
-## 3.0. Getting down to a single BAM file
+## 3.0. Processing collection
+
+
+
+
+## Still editing here
 
 The beauty of BAM datasets is that they can be combined in a single entity using so called *Read group* ([learn more](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Understanding_and_manipulating_SAM.2FBAM_datasets) about Read Groups on old wiki, which will be migrated here shortly). So let's finally reduce this collection to a single BAM dataset. For this we will use `MergeSamFiles` tool for the `Picard` suite:
 
