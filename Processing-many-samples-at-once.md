@@ -100,11 +100,10 @@ The beauty of BAM datasets is that they can be combined in a single entity using
 
 If you look at the picture above carefully, you will see that the **Select SAM/BAM dataset or dataset collection** parameter is empty (it says `No sam or bam datasets available.`). This is because we do not have single SAM or BAM datasets in the history. Instead we have a collection. So all you need to do is to click on the **folder** button and you will our BAM collection selected:
 
-![mergeSamFile_Collection](https://galaxyproject.org/galaxy101/mergeSamFiles.png)
+![mergeSamFile_Collection](https://galaxyproject.org/galaxy101/mergeSamFile_Collection.png)
 
 Now scroll down and click **Execute**. This will produce a single BAM dataset combining mapping results for our initial set of eight fastq files. 
 
 ####This works as easily with many more datasets!
 
 ##The End!
-
