@@ -31,3 +31,18 @@
  * 5.4. [Get coffee](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#54-get-coffee)
 - 6. [We did not fake this](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#6-we-did-not-fake-this)
 - 7. [If things don't work...](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#7-if-things-dont-work)
+
+##[Processing many samples at once](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once)
+
+- 0. [Getting data](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#0-getting-data)
+- 1. [Creating a paired dataset collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#1-creating-a-paired-dataset-collection)
+- 2. [Using collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#20-using-collections)
+- 3. [Processing collection as a single entity](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#3-processing-collection-as-a-single-entity)
+ * 3.0. [Ensuring consistency of BAM dataset](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#30-ensuring-consistency-of-bam-dataset)
+ * 3.1. [Retaining 'proper pairs'](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#31-retaining-proper-pairs)
+ * 3.2. [Merging collection into a single dataset](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#32-merging-collection-into-a-single-dataset)
+- 4. [Let's look at what we've got!](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#4-lets-look-at-what-weve-got)
+- 5. [We did not fake this:](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#5-we-did-not-fake-this)
+- 6. [If things don't work...](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#6-if-things-dont-work)
+
+
