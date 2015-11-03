@@ -108,7 +108,13 @@ Click **Execute**. As an output this tool will produce a collection contained cl
 
 ###. 3.1. Retaining 'proper pairs'
 
-Now let's clean the dataset further by only preserving truly paired reads (reads satisfying two requirements: (1) mapped as a proper pair, and (2) the mate is mapped consistently). For this we will use `Filter SAM or BAM` tools from **SAMTools** collection
+Now let's clean the dataset further by only preserving truly paired reads (reads satisfying two requirements: (1) read is paired, and (2) it is mapped as a proper pair). For this we will use `Filter SAM or BAM` tools from **SAMTools** collection:
+
+![filter](https://galaxyproject.org/galaxy101/filter.png)
+
+parameters should be set like this:
+
+![filter_closeup](https://galaxyproject.org/galaxy101/filter_closeup.png)
 
 
 ## Still editing here
