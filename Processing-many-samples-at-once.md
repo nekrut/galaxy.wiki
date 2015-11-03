@@ -10,7 +10,7 @@ Here we will show Galaxy features designed to help with the analysis of large nu
 
 :warning: *At this time this tutorial is using Galaxy's test server at http://test.galaxyproject.org. Once the main site is updated this tutorial will be edited.*
 
-## 0.0. Getting data
+## 0. Getting data
 [Here]( https://test.galaxyproject.org/u/anton/h/collections-1) is a history containing a few datasets we will be practicing with (as always with Galaxy tutorial you can upload your own data and play with it instead of the provided datasets):
 
 - `M117-bl_1` - family 117, mother, 1-st (**F**) read from **blood**
@@ -24,7 +24,7 @@ Here we will show Galaxy features designed to help with the analysis of large nu
 
 These datasets represent genomic DNA (enriched for mitochondria via a long range PCR) isolated from blood and cheek (buccal swab) of mother (`M117`) and her child (`M117C1`) that was sequenced on an Illumina miSeq machine as paired-read library (250-bp reads; see our [2014](http://www.pnas.org/content/111/43/15474.abstract) manuscript for **Methods**). 
 
-## 1.0. Creating a paired dataset collection
+## 1. Creating a paired dataset collection
 
 If you imported [history](https://test.galaxyproject.org/u/anton/h/collections) as described [above](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#00-getting-data), your screen will look something like this:
 
@@ -92,7 +92,9 @@ Let's look at this collection by clicking on it (panel **A** in the figure below
 
 ![bwa_memCollection_ABC](https://galaxyproject.org/galaxy101/bwa_memCollection_ABC.png)
 
-## 3.0. Processing collection
+## 3. Processing collection as a single entity
+
+### 3.0. Ensuring consistency of BAM dataset
 
 Now that `bwa-mem` has finished and generated a collection of BAM datasets we can continue to analyze the entire collection as a single Galaxy '*item*'. Let's perform cleanup of our BAM files with `cleanSam` utility from the **Picard** package:
 
@@ -102,9 +104,12 @@ If you look at the picture above carefully, you will see that the **Select SAM/B
 
 ![cleanSam_closeup](https://galaxyproject.org/galaxy101/cleanSam_closeup.png)
 
-Next we will fix mate information that can be mishandled by `bwa` by using **Picard*'s `FixMateInformation` tools:
+Click **Execute**. As an output this tool will produce a collection contained cleaned data.
 
-![FixMateInformation](https://galaxyproject.org/galaxy101/FixMateInformation.png)
+###. 3.1. Retaining 'proper pairs'
+
+Now let's clean the dataset further by only preserving truly paired reads (reads satisfying two requirements: (1) mapped as a proper pair, and (2) the mate is mapped consistently). For this we will use `Filter SAM or BAM` tools from **SAMTools** collection
+
 
 ## Still editing here
 
