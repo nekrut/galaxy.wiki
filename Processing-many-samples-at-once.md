@@ -94,6 +94,9 @@ Let's look at this collection by clicking on it (panel **A** in the figure below
 
 ## 3.0. Processing collection
 
+Now that `bwa-mem` has finished and generated a collection of BAM datasets we can continue to analyze the entire collection as a single Galaxy '*item*'. Let's perform cleanup of our BAM files with `cleanSam` utility from the **Picard** package:
+
+![cleanSam](https://galaxyproject.org/galaxy101/cleanSam.png)
 
 
 
@@ -101,7 +104,6 @@ Let's look at this collection by clicking on it (panel **A** in the figure below
 
 The beauty of BAM datasets is that they can be combined in a single entity using so called *Read group* ([learn more](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Understanding_and_manipulating_SAM.2FBAM_datasets) about Read Groups on old wiki, which will be migrated here shortly). So let's finally reduce this collection to a single BAM dataset. For this we will use `MergeSamFiles` tool for the `Picard` suite:
 
-![mergeSamFiles](https://galaxyproject.org/galaxy101/mergeSamFiles.png)
 
 If you look at the picture above carefully, you will see that the **Select SAM/BAM dataset or dataset collection** parameter is empty (it says `No sam or bam datasets available.`). This is because we do not have single SAM or BAM datasets in the history. Instead we have a collection. So all you need to do is to click on the **folder** button and you will our BAM collection selected:
 
