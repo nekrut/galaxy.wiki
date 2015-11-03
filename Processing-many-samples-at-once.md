@@ -140,6 +140,10 @@ Set **Probability (between 0 and 1) that any given read will be kept** to roughl
 
 ![downsample_closeup](https://galaxyproject.org/galaxy101/downsample_closeup.png)
 
+This will generate another BAM dataset containing only 5% of the original reads and much smaller as a result. Click on this dataset and you will see links to various genome browsers:
+
+![downsample_closeup](https://galaxyproject.org/galaxy101/downsample_closeup.png)
+
 ####This works as easily with many more datasets!
 
 ##The End!
