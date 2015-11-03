@@ -142,7 +142,9 @@ Set **Probability (between 0 and 1) that any given read will be kept** to roughl
 
 This will generate another BAM dataset containing only 5% of the original reads and much smaller as a result. Click on this dataset and you will see links to various genome browsers:
 
-![downsample_closeup](https://galaxyproject.org/galaxy101/downsample_closeup.png)
+![browserLinks](https://galaxyproject.org/galaxy101/browserLinks.png)
+
+Click the **Human hg38** link in the **display with IGV** line as highlighted above ([learn](https://wiki.galaxyproject.org/Learn/GalaxyNGS101#Visualizing_multiple_datasets_in_Integrated_Genome_Viewer_.28IGV.29) more about displaying Galaxy data in IGV)
 
 ####This works as easily with many more datasets!
 
