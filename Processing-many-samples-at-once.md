@@ -154,15 +154,9 @@ The two histories and the workflow described in this page are accessible directl
 * History [**Collections**]( https://test.galaxyproject.org/u/anton/h/collections-1)
 * History [**Collections (full analysis)**](  https://test.galaxyproject.org/u/anton/h/collections-full-analysis)
 
-From there you can import histories and workflows to make them your own. For example, to import **Galaxy 101 (2015)** history simply click [this link](https://usegalaxy.org/u/aun1/h/galaxy-101-2015) and select `Import history` link:
-
-![Final view](http://galaxy.psu.edu/galaxy101/importHistory.png)
+From there you can import histories and workflows to make them your own. 
 
 ## 6. If things don't work...
 ...you need to complain. Use [Galaxy's BioStar Channel](https://usegalaxy.org/biostar/biostar_redirect) to do this. 
 
 ## :clap: The End
-
-####This works as easily with many more datasets!
-
-##The End!
