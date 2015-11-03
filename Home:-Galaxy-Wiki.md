@@ -1,7 +1,7 @@
 :exclamation: *The Galaxy wiki is in the process of being reorganized and rewritten. This github-based site will serve as a temporary repository for our newest pages. The old wiki is [here](https://wiki.galaxyproject.org/).*
 
 ## Table of contents
-###[Galaxy 101](https://github.com/nekrut/galaxy/wiki/Galaxy101-1)
+###[Galaxy 101](https://github.com/nekrut/galaxy/wiki/Galaxy101-1) (sections 1 & 2)
 - 0. [Organizing your windows and setting up Galaxy account](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#0-organizing-your-windows-and-setting-up-galaxy-account)
  * 0.0. [Getting your display sorted out](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#00-getting-your-display-sorted-out)
  * 0.1. [Setting up Galaxy account](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#01-setting-up-galaxy-account)
