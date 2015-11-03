@@ -26,7 +26,7 @@ These datasets represent genomic DNA (enriched for mitochondria via a long range
 
 ## 1.0. Creating a paired dataset collection
 
-If you imported [history]((https://test.galaxyproject.org/u/anton/h/collections) as described [above](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#00-getting-data), your screen will look something like this:
+If you imported [history](https://test.galaxyproject.org/u/anton/h/collections) as described [above](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#00-getting-data), your screen will look something like this:
 
 ![manyDatasets](https://galaxyproject.org/galaxy101/manyDatasets.png)
 
