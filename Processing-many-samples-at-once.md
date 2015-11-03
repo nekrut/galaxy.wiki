@@ -11,7 +11,7 @@ Here we will show Galaxy features designed to help with the analysis of large nu
 :warning: *At this time this tutorial is using Galaxy's test server at http://test.galaxyproject.org. Once the main site is updated this tutorial will be edited.*
 
 ## 0.0. Getting data
-[Here](https://test.galaxyproject.org/u/anton/h/collections) is a history containing a few datasets we will be practicing with (as always with Galaxy tutorial you can upload your own data and play with it instead of the provided datasets):
+[Here]( https://test.galaxyproject.org/u/anton/h/collections-1) is a history containing a few datasets we will be practicing with (as always with Galaxy tutorial you can upload your own data and play with it instead of the provided datasets):
 
 - `M117-bl_1` - family 117, mother, 1-st (**F**) read from **blood**
 - `M117-bl_2` - family 117, mother, 2-nd (**R**) read from **blood**
