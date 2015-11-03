@@ -1,6 +1,4 @@
-Welcome to the galaxy wiki!
-
-:exclamation: The Galaxy wiki is in the process of being reorganized and rewritten. This github-based site will serve as a temporary repository for our newest pages. The old wiki is [here](https://wiki.galaxyproject.org/).
+:exclamation: *The Galaxy wiki is in the process of being reorganized and rewritten. This github-based site will serve as a temporary repository for our newest pages. The old wiki is [here](https://wiki.galaxyproject.org/).*
 
 ## Table of contents
 - 0. [Organizing your windows and setting up Galaxy account](https://github.com/nekrut/galaxy/wiki/Galaxy101-1#0-organizing-your-windows-and-setting-up-galaxy-account)
