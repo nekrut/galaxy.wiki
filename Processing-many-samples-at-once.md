@@ -98,6 +98,10 @@ Now that `bwa-mem` has finished and generated a collection of BAM datasets we ca
 
 ![cleanSam](https://galaxyproject.org/galaxy101/cleanSam.png)
 
+If you look at the picture above carefully, you will see that the **Select SAM/BAM dataset or dataset collection** parameter is empty (it says `No sam or bam datasets available.`). This is because we do not have single SAM or BAM datasets in the history. Instead we have a collection. So all you need to do is to click on the **folder** button ![folder](https://galaxyproject.org/galaxy101/folder.png)and you will our BAM collection selected:
+
+![mergeSamFile_Collection](https://galaxyproject.org/galaxy101/mergeSamFile.png)
+
 
 
 ## Still editing here
