@@ -100,7 +100,7 @@ Now that `bwa-mem` has finished and generated a collection of BAM datasets we ca
 
 If you look at the picture above carefully, you will see that the **Select SAM/BAM dataset or dataset collection** parameter is empty (it says `No sam or bam datasets available.`). This is because we do not have single SAM or BAM datasets in the history. Instead we have a collection. So all you need to do is to click on the **folder** (![folder](https://galaxyproject.org/galaxy101/folder.png)) button and you will our BAM collection selected:
 
-![mergeSamFile_Collection](https://galaxyproject.org/galaxy101/mergeSamFile.png)
+![cleanSam_closeup](https://galaxyproject.org/galaxy101/cleanSam_closeup.png)
 
 Next we will fix mate information that can be mishandled by `bwa` by using **Picard*'s `FixMateInformation` tools:
 
