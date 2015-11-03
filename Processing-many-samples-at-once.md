@@ -112,7 +112,7 @@ Now let's clean the dataset further by only preserving truly paired reads (reads
 
 ![filter](https://galaxyproject.org/galaxy101/filter.png)
 
-parameters should be set like this:
+parameters should be set as shown below. By setting mapping quality to `20` we avoid reads mapping to multiple locations and by using **Filter on bitwise flag** option we ensure that the resulting dataset will contain only properly paired reads.
 
 ![filter_closeup](https://galaxyproject.org/galaxy101/filter_closeup.png)
 
