@@ -148,6 +148,21 @@ Click the **Human hg38** link in the **display with IGV** line as highlighted ab
 
 ![igv](https://galaxyproject.org/galaxy101/igv.png)
 
+## 5. We did not fake this:
+The two histories and the workflow described in this page are accessible directly from this page below:
+
+* History [**Collections**]( https://test.galaxyproject.org/u/anton/h/collections-1)
+* History [**Collections (full analysis)**](  https://test.galaxyproject.org/u/anton/h/collections-full-analysis)
+
+From there you can import histories and workflows to make them your own. For example, to import **Galaxy 101 (2015)** history simply click [this link](https://usegalaxy.org/u/aun1/h/galaxy-101-2015) and select `Import history` link:
+
+![Final view](http://galaxy.psu.edu/galaxy101/importHistory.png)
+
+## 6. If things don't work...
+...you need to complain. Use [Galaxy's BioStar Channel](https://usegalaxy.org/biostar/biostar_redirect) to do this. 
+
+## :clap: The End
+
 ####This works as easily with many more datasets!
 
 ##The End!
