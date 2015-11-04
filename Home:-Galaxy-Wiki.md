@@ -36,7 +36,7 @@
 
 - 0. [Getting data](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#0-getting-data)
 - 1. [Creating a paired dataset collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#1-creating-a-paired-dataset-collection)
-- 2. [Using collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#20-using-collections)
+- 2. [Using a collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#20-using-collections)
 - 3. [Processing collection as a single entity](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#3-processing-collection-as-a-single-entity)
  * 3.0. [Ensuring consistency of BAM dataset](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#30-ensuring-consistency-of-bam-dataset)
  * 3.1. [Retaining 'proper pairs'](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#31-retaining-proper-pairs)
