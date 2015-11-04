@@ -32,7 +32,7 @@
 - 6. [We did not fake this](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#6-we-did-not-fake-this)
 - 7. [If things don't work...](https://github.com/nekrut/galaxy/wiki/Galaxy101-2#7-if-things-dont-work)
 
-##[Processing many samples at once](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once)
+###[Processing many samples at once](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once)
 
 - 0. [Getting data](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#0-getting-data)
 - 1. [Creating a paired dataset collection](https://github.com/nekrut/galaxy/wiki/Processing-many-samples-at-once#1-creating-a-paired-dataset-collection)
