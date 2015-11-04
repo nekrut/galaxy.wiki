@@ -154,7 +154,7 @@ The two histories and the workflow described in this page are accessible directl
 * History [**Collections**]( https://test.galaxyproject.org/u/anton/h/collections-1)
 * History [**Collections (full analysis)**](  https://test.galaxyproject.org/u/anton/h/collections-full-analysis)
 
-From there you can import histories and workflows to make them your own. 
+From there you can import histories to make them your own. 
 
 ## 6. If things don't work...
 ...you need to complain. Use [Galaxy's BioStar Channel](https://usegalaxy.org/biostar/biostar_redirect) to do this. 
