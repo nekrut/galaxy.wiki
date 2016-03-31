@@ -1,6 +1,6 @@
 ## Variant calling: Diploid case
 
-> Much of Galaxy-related features described in the section have been developed by Björn Grüning (@bgruening) and configured by Dave Bouvier (@davebx).
+> Much of Galaxy-related features described in this section have been developed by Björn Grüning (@bgruening) and configured by Dave Bouvier (@davebx).
 
 Variant calling is a complex field that was significantly propelled by advances in DNA sequencing and efforts of large scientific consortia such as the [1000 Genomes](http://www.1000genomes.org). Here we summarize basic ideas central to Genotype and Variant calling. First, let's contrast the two things although they often go together:
 
