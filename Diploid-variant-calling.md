@@ -49,7 +49,7 @@ Suppose you have `A` samples with a variant in a population. You are performing 
 
 | Polymorphisms | Variant Calls | Polymorphisms and Variant Calls |
 |---------------|---------------|---------------------------------|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/pA.png)|![](https://github.com/nekrut/BMMB554/blob/master/images/pB.png)|![](https://github.com/nekrut/galaxy/wiki/images/pAB.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/pA.png)|![](https://github.com/nekrut/BMMB554/blob/master/images/pB.png)|![](https://github.com/nekrut/galaxy/wiki/images/pAB.png)|
 
 Now we can ask the following question: *What is the probability of a having a real polymorphism* **A** *given our observation of variants in reads* **B**? In other words *what is the probability of* **A** *given* **B**? Or, as stated in the original [blog](https://oscarbonilla.com/2009/05/visualizing-bayes-theorem/): "*given that we are in region `B` what is the probability that we are in the region `AB`*?":
 
@@ -97,7 +97,7 @@ Freebayes id a *haplotype-based* variant caller. This implies that instead of lo
 
 |Haplotype-based calling |
 |------------------------|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/freebayes.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/freebayes.png)|
 |<sub>Looking at a haplotype window makes misalignments tolerable. In this case a low complexity poly(A) stretch is misaligned. As a result looking at individual positions will result in calling multiple spurious varians. In the case of FreeBayes looking at a haplotype identifies two alleles (this is a diploid example) `A(7)` and `A(6)`, while `A(8)` is likely an error. Image by [Erik Garrison](https://github.com/ekg/freebayes)</sub>|
 
 ### Let's try it
@@ -117,9 +117,9 @@ Here is what to do to load the data:
 | Loading the data |
 |------------------|
 | Go to the [data library](https://usegalaxy.org/library/list#folders/F9ff2d127cd7ed6bc) and select both BAM and PED datasets. Then Click `to History` button:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/library_import.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/library_import.png)|
 |The datasets will appear in your history:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/library_import_complete.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/library_import_complete.png)|
 
 #### Generating and post-processing FreeBayes calls
 
@@ -128,16 +128,16 @@ Select **FreeBayes** from **NGS: Variant Analysis** section of the tool menu (le
 | Running FreeBayes |
 |------------------|
 | Make sure the top part of the interface looks like shown below. Here we selected `GIAB-Ashkenazim-Trio-hg19` as input and set **Using reference genome** to `hg19` and **Choose parameter selection level** to `5. Complete list of all options`:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/FreeBayes_settings.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/FreeBayes_settings.png)|
 |Scrolling down to **Tweak algorithmic features?** click `Yes` and set **Calculate the marginal probability of genotypes and report as GQ in each sample field in the VCF output** to `Yes`. This would help us evaluating the quality of genotype calls.|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/freebayes_gq.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/freebayes_gq.png)|
 
 This produces a dataset in [VCF](http://www.1000genomes.org/wiki/Analysis/variant-call-format) format containing 35 putative variants. Before we can continue we need to post-process this dataset by breaking compound variants into multiple independent variants with **VcfAllelicPrimitives** tool found within **NGS: VCF Manipulation** section. This is necessary for ensuring the smooth sailing through downstream analyses:
 
 | Simplifying variant representation |
 |------------------|
 | Select FreeBayes output as the input for this tool and make sure **Maintain site and allele-level annotations when decomposing** and **Maintain genotype-level annotations when decomposing** are set to `Yes`:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/vcfallelicprimitives.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/vcfallelicprimitives.png)|
 
 **VCFAllelicPrimities** generated a VCF files containing 37 records (the input VCF only contained 35). This is because a multiple nucleotide polymorphism (`TAGG|CAGA`) at position 618851 have been converted to two:
 
@@ -152,11 +152,11 @@ At this point we are ready to begin annotating variants using [SnpEff](http://sn
 | Annotating with SnpEff |
 |------------------|
 | Select the latest version of annotation database matching genome version against which reads were mapped and VCF produced. In this case it is `GRCh37.75: hg19`|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/snpeff.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/snpeff.png)|
 |SnpEff will generate two outputs: (1) an annotated VCF file and (2) an HTML report. The report contains a number of useful metrics such as distribution of variants across gene features:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/snpeff_chart.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/snpeff_chart.png)|
 |or changes to codons: |
-|![](https://github.com/nekrut/BMMB554/blob/master/images/snpeff_codons.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/snpeff_codons.png)|
 
 ### Manipulating variation data with GEMINI
 Now that we have an annotated VCF file it is time to peek inside our variation data. [Aaron Quinlan](http://quinlanlab.org/), creator of [GEMINI](http://gemini.readthedocs.org/en/latest/index.html), calls it *Detective work*. 
@@ -176,10 +176,10 @@ So let's load data into GEMINI:
 | Loading data into GEMINI |
 |------------------|
 | Set VCF and PED inputs: |
-|![](https://github.com/nekrut/BMMB554/blob/master/images/gemini_load.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/gemini_load.png)|
 | This creates a sqlite database. To see the content of the database use **GEMINI_db_info**:|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/gemini_db_info.png)|
-|This produce a list of [all tables and fields](https://github.com/nekrut/BMMB554/blob/master/datasets/gemini_tables.txt) in the database.|
+|![](https://github.com/nekrut/galaxy/wiki/images/gemini_db_info.png)|
+|This produce a list of [all tables and fields](https://github.com/nekrut/galaxy/wiki/datasets/gemini_tables.txt) in the database.|
 
 #### Querying GEMINI database
 
@@ -190,7 +190,7 @@ The examples below are taken from "[Intro to Gemini](https://s3.amazonaws.com/ge
 | Querying GEMINI database |
 |------------------|
 | :question: *Select "novel" varinats that are not annotated in dbSNP database*. Type `SELECT count(*) FROM variants WHERE in_dbsnp == 0` into **The query to be issued to the database**: |
-|![](https://github.com/nekrut/BMMB554/blob/master/images/gemini_query1.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/gemini_query1.png)|
 | As we can see from [output](https://usegalaxy.org/datasets/bbd44e69cb8906b51bb37b9032761321/display/?preview=True) there are 21 variants that are not annotated in dbSNP.|
 | :question:  *Find variants in POLRMT gene*: `SELECT * FROM variants WHERE filter is NULL and gene = 'POLRMT'`|
 |The above query will produce [output](https://usegalaxy.org/datasets/bbd44e69cb8906b5a0bb5b2cc0695697/display/?preview=True) with very large number of columns. To restrict the number of columns to a manageable set let's use this command: `SELECT rs_ids, aaf_esp_ea, impact, clinvar_disease_name, clinvar_sig FROM variants WHERE filter is NULL and gene = 'POLRMT'` (column definitions can be found [here](http://gemini.readthedocs.org/en/latest/content/database_schema.html)) |
@@ -210,7 +210,7 @@ GEMINI provides access to genotype, sequencing depth, genotype quality, and geno
 |------------------|
 | :question: *At how many sites does child have a non-reference allele?*|
 |To answer this question we will use two fields of **GEMINI_query** interface: Type `SELECT * from variants` into **The query to be issued to the database** and `gt_types.HG002_NA24385_son <> HOM_REF` into **Restrictions to apply to genotype values**.|
-|![](https://github.com/nekrut/BMMB554/blob/master/images/gemini_query2.png)|
+|![](https://github.com/nekrut/galaxy/wiki/images/gemini_query2.png)|
 |[Output](https://usegalaxy.org/datasets/bbd44e69cb8906b560921700703d0255/display/?preview=True)|
 | :question: *At how many sites both father and son have non reference alleles?*|
 |Type the same expression `SELECT * from variants` into **The query to be issued to the database** and `(gt_types.HG002_NA24385_son <> HOM_REF AND gt_types.HG003_NA24149_father <> HOM_REF)` into **Restrictions to apply to genotype values**.|
@@ -246,19 +246,19 @@ This short tutorial should give you an overall idea on how generate variant data
 * Right click on :arrow_forward: symbol and open Galaxy history in another new browser tab;
 * When Galaxy history interface opens you will need to click **Import history** link highlighted with a red border in the following figure:
 
-![](https://github.com/nekrut/BMMB554/blob/master/images/import_history.png)
+![](https://github.com/nekrut/galaxy/wiki/images/import_history.png)
 
 * If you have a wide screen arrange browsers tabs side by side:
 
-![](https://github.com/nekrut/BMMB554/blob/master/images/side-by-side.png)
+![](https://github.com/nekrut/galaxy/wiki/images/side-by-side.png)
 
 * Proceed with tutorial. For example, to repeat the following command from GEMINI tutorial:
 
-![](https://github.com/nekrut/BMMB554/blob/master/images/gemini_command.png)
+![](https://github.com/nekrut/galaxy/wiki/images/gemini_command.png)
 
 * Use Galaxy's **GEMINI_load** tool:
 
-![](https://github.com/nekrut/BMMB554/blob/master/images/galaxy_command.png)
+![](https://github.com/nekrut/galaxy/wiki/images/galaxy_command.png)
 
 * and so on....
 
