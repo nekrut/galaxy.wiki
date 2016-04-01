@@ -21,7 +21,7 @@ However, continuing evolution of variant detection methods has made some of thes
 
 ### How does SNP calling and genotyping work?
 
-Considers a set of sequencing reads derived from a diploid individual:
+Consider a set of sequencing reads derived from a diploid individual:
 
 ```
 REFERENCE: atcatgacggcaGtagcatat
