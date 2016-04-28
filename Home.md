@@ -1,4 +1,4 @@
-:exclamation: *The Galaxy wiki is in the process of being reorganized and rewritten. This github-based site will serve as a temporary repository for our newest pages. The old wiki is [here](https://wiki.galaxyproject.org/).*
+> :exclamation: *The Galaxy wiki is in the process of being reorganized and rewritten. This github-based site will serve as a temporary repository for our newest pages. The old wiki is [here](https://wiki.galaxyproject.org/).*
 
 ## Table of contents
  * **Galaxy 101** - explains basics of Galaxy use. This tutorial takes you through downloading human genome annotation from UCSC Table Browser and manipulation of these data to count the number of single nucleotide polymorphisms in exons of protein-coding genes. It end with the creation of a workflow and its use for the analysis of new data. This tutorial consists of two parts:
