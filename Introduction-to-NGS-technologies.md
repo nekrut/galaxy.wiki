@@ -1,6 +1,6 @@
 # Overview of sequencing technologies
 
-## 454 sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121286060) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-454#)
+## 454 | [Video](https://vimeo.com/121286060) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-454#)
 
 ### Reading
 Year | Publication
@@ -11,7 +11,7 @@ Year | Publication
 2007 | [Errors in 454 data - Huse et al. ](http://genomebiology.com/content/pdf/gb-2007-8-7-r143.pdf)
 2010 | [Properties of 454 data - Balzer et al.](http://bioinformatics.oxfordjournals.org/content/26/18/i420.full.pdf+html)
 
-## Illumina sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121178846) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-illumina#) 
+## Illumina | [Video](https://vimeo.com/121178846) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-illumina#) 
 
 ### Reading
 Year | Publication
