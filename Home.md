@@ -8,4 +8,6 @@
  * [**Diploid variant calling**](https://github.com/nekrut/galaxy/wiki/Diploid-variant-calling) - this tutorial demonstrates the use of Galaxy for finding seqeunce varinats in diploid genomes.
  * [**Reference-based RNAseq**](https://github.com/nekrut/galaxy/wiki/Reference-based-RNA-seq) - an in depth overview of reference-based RNAseq analysis including methodological details and hand-on explanation of differential gene expression analysis.
 
+## Additional resources
+
 
