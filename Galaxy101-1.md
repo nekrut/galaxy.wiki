@@ -1,3 +1,8 @@
+# The tutorial has been updated and moved
+
+*Please see it in the [new location](https://galaxyproject.org/tutorials/g101/)*
+
+
 # Galaxy 101-1: The first thing you should try
 
 In this very simple example we will introduce you to bare basics of Galaxy:
